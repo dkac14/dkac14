@@ -1,9 +1,11 @@
 <h2>Hey, I'm Domenica 👋</h2>
 
-Computer Science student at ESPOL, Ecuador, interested in full-stack development and AI.<br>
-I like building useful things, exploring new ideas, and learning by shipping projects.
+Computer Science student at ESPOL, Full-Stack Developer, and Research Intern at CIPAT.<br>
+Teaching Assistant exploring AI, IoT, and software that makes a real-world impact.
 
-🚀 **Recent work:** NASA Space Apps · sustainability · student-focused tools
+🏆 **Highlights:** 1st place · SpaceHACK for Sustainability 2025 &nbsp;|&nbsp; 2nd place · Hack2Impact 2026 &nbsp;|&nbsp; 2nd place · IEEE ULEAM National IoT Competition 2026
+
+🎓 **Selected certifications:** Microsoft Azure AI Fundamentals · CCNA: Introduction to Networks · GCI World Data Science
 
 <p align="center">
   <img src="https://github.com/dkac14/cozy-coding-room/blob/main/output/coding-room.gif?raw=true" alt="Cozy coding room" width="100%">
